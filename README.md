@@ -11,3 +11,6 @@ VALUES (
     1,
     GETUTCDATE()
 );
+
+
+Procurar ajustar el string de conexion en appsetting.json ConnectionStrings 
