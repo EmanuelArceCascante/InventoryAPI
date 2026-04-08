@@ -7,7 +7,7 @@ VALUES (
     'admin',
     'admin@admin.com',
     '$2a$11$910HEKneMUPCjk0allb31OGSxlw1eZiBAwzn4odFDMeT1gw7JAgs6',
-    1,              -- asegúrate que este RoleId exista (ej: Admin)
+    1,              
     1,
     GETUTCDATE()
 );
